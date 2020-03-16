@@ -8,7 +8,7 @@ Al usar Amazon RDS, la base de datos estará en una instancia separada de la ins
 ![CreateDB.png](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/5.DB/CreateDB.png)
 
 ### Elegir el motor de la base de datos.
-Para este caso seleccionaremos MySQL
+* Para este caso seleccionaremos MySQL
 ![MySQL](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/5.DB/MySql.jpeg)
 
 ### Templates
@@ -40,6 +40,8 @@ Para este caso seleccionaremos MySQL
 
 ### Additional Configuration
 * Establecemos un nombre de la base de datos inicial en **wordpress**. Esto asegura que RDS cree la base de datos en la instancia de MySQL luego de la inicialización.
+
+![Aditional](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/5.DB/AdicionalConfig.png)
 
 > Esta es la configuración de la base de datos , para finalizar basta con dar click en el boton **Create database** en la esquina inferior derecha 
 
