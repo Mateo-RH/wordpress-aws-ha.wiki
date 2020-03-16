@@ -1,37 +1,48 @@
-# Descripción
+# Creación de una base de datos MySQL con RDS
 ***
-Para esta implementación se creara **2 instancias _EC2_**, una en la _Subnet_ publica y la otra en la _Subnet_ privada.
+Para esta implementación se creara una base de datos MySQL para nuestro sitio de _WordPress_
+Al usar Amazon RDS, la base de datos estará en una instancia separada de la instalación de _WordPress_, por lo que no competirán por los recursos
 
-La **primera** instancia servirá para poder acceder a la segunda instancia y realizar las configuraciones debidas de la aplicación.
-> Este tipo de instancias se conoce como _Bastion Host_
+### Crear Base de datos MySQL. 
+* En la consola de **AWS**, encontramos **Amazon RDS** y al dar click en el boton _Create database_ empezamos la creación y configuración de la base de datos
+![CreateDB.png](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/5.DB/CreateDB.png)
 
-La **segunda** instancia sera donde se despliegue y configure la aplicación.
+### Elegir el motor de la base de datos.
+Para este caso seleccionaremos MySQL
+![MySQL](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/5.DB/MySql.jpeg)
 
-### 1. Creamos el _Bastion Host_
-* Desplegamos una instancia en la _VPC_ que creamos, y lo asociamos a la _Subnet_ publica
+### Templates
+* En la sección **Templates** hay 3 opciones disponibles. Nosotros escogeremos **Production**, ya que deseamos utilizar funciones de producción e implementar **multi-AZ**, para _failover_ automático y recuperación en caso de un problema de insfraestructura;
 
-![DescripcionDelBastion.jpeg](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/2.Bastion/1.DescripcionDelBastion.jpeg?raw=true)
+![Template](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/5.DB/Template.png)
 
-### 2. Configuramos el grupo de seguridad para el _Bastion Host_
-* Habilitamos el puerto 22 para cualquier fuente o exclusivamente para nuestra ip si deseamos una capa extra de seguridad
+### Settings 
+* En este paso se incluirá el nombre de la base de datos, el nombre de usuario y la contraseña.
+* en la sección **Settings**, ingresamos **wordpress** como el identificador de instancia de la base de datos. luego especificamos el nombre de usuario y contraseña _master_ para la base de datos.
 
-![2.SG-Bastion](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/2.Bastion/2.SG-Bastion.jpeg?raw=true)
+![Settings](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/5.DB/Settings.png) 
 
-### 3. Creamos la instancia privada
-* Desplegamos una instancia en la _VPC_ que creamos, y lo asociamos a la _Subnet_ privada
-> Esta sera la instancia donde configuraremos wordpress mas adelante
+### Storage
+*  A continuación  seleccionaremos detalles de almacenamiento para que la base de datos sea auto-escalable, y tenga una mayor capacidad 
 
-![3.DescripcionDelWordpress](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/2.Bastion/3.DescripcionDelWordpress.jpeg?raw=true)
+![Storage](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/5.DB/Storage.jpeg)
 
-### 4. Configuramos el grupo de seguridad para la instancia privada
-* Habilitamos el puerto 22 exclusivamente para el grupo de seguridad del _Bastion Host_
-* Habilitamos el puerto 80 para cualquier tipo de fuente
+### Availability & durability
 
-![4-SG-Wordpress](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/2.Bastion/4-SG-Wordpress.jpeg?raw=true)
+* En esta parte seleccionamos la opción marcada , ya que **Multi-AZ** lo que nos permite es mantener automáticamente una réplica en espera, sincrónica en una zona de disponibilidad diferente.
+![Multi](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/5.DB/Multi.jpeg)
 
-### 5. Accedemos a nuestra instancia privada utilizando _SSH port forwarding_
-* **ssh-agent bash**: Desbloquea nuestras llaves y las almacena en memoria (este programa finaliza al cerrar la terminal)
-* **ssh-add**: Carga al _ssh-agent bash_ la llave que queremos desbloquear
-* **ssh -A**: Permite pasar la llave entre maquinas cargándola desde nuestro computador
+### Connectivity
 
-![5.SSH-Wordpress](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/2.Bastion/5.SSH-Wordpress.jpeg?raw=true)
+* En este caso vamos a seleccionar la **VPC** que define el entorno de red virtual para esta instancia de base de datos, con un **Subnet Group** correspondiente 
+
+![Subnet](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/5.DB/Subnet.jpeg)
+
+### Additional Configuration
+* Establecemos un nombre de la base de datos inicial en **wordpress**. Esto asegura que RDS cree la base de datos en la instancia de MySQL luego de la inicialización.
+
+> Esta es la configuración de la base de datos , para finalizar basta con dar click en el boton **Create database** en la esquina inferior derecha 
+
+
+
+
