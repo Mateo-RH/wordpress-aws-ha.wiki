@@ -4,11 +4,14 @@ Para esta implementación se creara una base de datos MySQL para nuestro sitio d
 Al usar Amazon RDS, la base de datos estará en una instancia separada de la instalación de _WordPress_, por lo que no competirán por los recursos
 
 ### Crear Base de datos MySQL. 
+
 * En la consola de **AWS**, encontramos **Amazon RDS** y al dar click en el boton _Create database_ empezamos la creación y configuración de la base de datos
+
 ![CreateDB.png](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/5.DB/CreateDB.png)
 
 ### Elegir el motor de la base de datos.
 * Para este caso seleccionaremos MySQL
+
 ![MySQL](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/5.DB/MySql.jpeg)
 
 ### Templates
