@@ -2,9 +2,9 @@
 
 ***
 
-[0. DCA](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/0.-DCA)
-[1. VPC](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/1.-VPC)
-[2. Bastion Host](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/2.-Bastion-Host)
-[3. AutoScaling Groups](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/3.-Scaling-Groups)
+0. [DCA](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/0.-DCA)
+1. [VPC](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/1.-VPC)
+2. [Bastion Host](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/2.-Bastion-Host)
+3. [AutoScaling Groups](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/3.-Scaling-Groups)
 4. ELB
-[5. Data Base](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/5.-DB)
+5. [Data Base](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/5.-DB)
