@@ -37,7 +37,8 @@ Al usar Amazon RDS, la base de datos estará en una instancia separada de la ins
 
 ### Connectivity
 
-* En este caso vamos a seleccionar la **VPC** que define el entorno de red virtual para esta instancia de base de datos, con un **Subnet Group** correspondiente 
+* En este caso vamos a seleccionar la **VPC** que creamos previamente y le asignaremos un _VPC Security Groupt_
+que nosotros configuremos con las _Subnets_ privadas. 
 
 ![Subnet](https://github.com/Mateo-RH/wordpress-aws-ha/blob/master/Imagenes/5.DB/Subnet.jpeg)
 
