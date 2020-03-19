@@ -8,3 +8,7 @@
 3. [AutoScaling Groups](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/3.-Scaling-Groups)
 4. ELB
 5. [Data Base](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/5.-DB)
+6. [Wordpress](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/6.-Wordpress-(EC2))
+7. [Plugins](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/7.-Plugins-(Performance))
+8. [Bucket S3](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/8.-S3-Storage)
+8. [CDN](https://github.com/Mateo-RH/wordpress-aws-ha/wiki/9.-CDN)
