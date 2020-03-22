@@ -4,12 +4,12 @@ _Lo primero es saber que vamos a utilizar_
 
 ### Lista de Servicios:
 
-1. Instancias *Amazon EC2*
-2. Almacenamiento *Amazon S3*
-3. Servicio web para la entrega del contenido *Amazon CloudFront*
-4. Base de datos *Amazon RDS*
-5. Balanceador de cargas *Amazon Elastic Load Balancing*
-6. Servicio de Monitoreo *Amazon CloudWatch*
+1. Instancias **Amazon EC2**
+2. Almacenamiento **Amazon S3**
+3. Servicio web para la entrega del contenido **Amazon CloudFront**
+4. Base de datos **Amazon RDS**
+5. Balanceador de cargas **Amazon Elastic Load Balancing**
+6. Servicio de Monitoreo **Amazon CloudWatch**
 7. Dominio _(Gratis)_
 8. Certificado _(Gratis)_
 
