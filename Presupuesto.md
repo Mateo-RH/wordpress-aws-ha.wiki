@@ -66,6 +66,7 @@ Imagen
 
 
 ## Resumen
+_con Instancias Micro_
 
 * 29 Instancias Micro EC2 = **$246,50**  * 12 Instancias Medium EC2 = **$407,64**
 * 1 S3 = **$12,73**
@@ -76,7 +77,20 @@ Imagen
 * 1 Dominio = **$0,0**
 * 1 Certificado = **$0,0**
 
-### Total = **$655,10**                  Total = **$824,94**
+#### Total = **$655,10**                 
+
+_con Instancias Medium_
+
+* 12 Instancias Medium EC2 = **$407,64**
+* 1 S3 = **$12,73**
+* CloudFront = **$48,25**
+* 1 RDS = **$233,21**
+* 1 ELB = **$4,47**
+* 1 CloudWatch = **$209,5**
+* 1 Dominio = **$0,0**
+* 1 Certificado = **$0,0**
+
+#### Total = **$824,94**
 
 
 
