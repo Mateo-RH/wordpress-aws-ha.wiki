@@ -45,7 +45,7 @@ Imagen
 ### Amazon RDS
 
 * Necesitaremos una base de datos MySQL de clase **_db.t2.micro_**  **_Multi-AZ_** con 500 GB de almacenamiento.
-* Este servicio nos costaría **$233,21**
+* Este servicio nos costaría **$233,21** Mensuales
 
 Imagen 
 
@@ -68,7 +68,7 @@ Imagen
 ## Resumen
 _con Instancias Micro_
 
-* 29 Instancias Micro EC2 = **$246,50**  * 12 Instancias Medium EC2 = **$407,64**
+* 29 Instancias Micro EC2 = **$246,50**  
 * 1 S3 = **$12,73**
 * CloudFront = **$48,25**
 * 1 RDS = **$233,21**
