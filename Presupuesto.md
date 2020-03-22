@@ -11,7 +11,7 @@ _Lo primero es saber que vamos a utilizar_
 5. Balanceador de cargas *Amazon Elastic Load Balancing*
 6. Servicio de Monitoreo *Amazon CloudWatch*
 7. Dominio _(Gratis)_
-8. Certificado _(Gratis)
+8. Certificado _(Gratis)_
 
 _Amazon Ofrece una calculadora para obtener la cotización de nuestros servicios_
 
